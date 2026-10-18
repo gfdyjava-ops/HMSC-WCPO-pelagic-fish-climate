@@ -48,9 +48,6 @@ XData <- df %>%
   select(all_of(env_cols)) %>%
   as.data.frame()  # Ensure it is a data.frame, not tibble/matrix
 
-# Validate XData type (Optional, for troubleshooting)
-str(XData)  # All columns should be numeric type, not matrix
-
 # -------------------------- 3. Phylogenetic Tree Construction (Completely unchanged) -------------------------
 sciname_map <- c(
   SKJ = "Katsuwonus pelamis", YFT = "Thunnus albacares", BET = "Thunnus obesus",

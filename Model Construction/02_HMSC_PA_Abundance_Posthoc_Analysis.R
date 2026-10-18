@@ -230,7 +230,3 @@ plot(coda_obj_PA$Beta[, 1:266], main = "MCMC Trace of Beta Coefficients (PA Mode
 plot(coda_obj_AB$Beta[, 1:266], main = "MCMC Trace of Beta Coefficients (Abundance Model)")
 dev.off()
 
-#=========================================================================
-# End of full analytical pipeline
-# Run sessionInfo() for code availability statement in supplementary materials
-# sessionInfo()
